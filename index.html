@@ -1,0 +1,422 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Auto Escola Guadalupe | Sua CNH na Zona Norte</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f2f3ff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#f9bd22",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#dae2fd",
+                        "surface-container-high": "#e2e7ff",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#5c3f40",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#920028",
+                        "tertiary-fixed-dim": "#4ae176",
+                        "background": "#faf8ff",
+                        "surface-container-highest": "#dae2fd",
+                        "secondary": "#795900",
+                        "outline-variant": "#e5bdbe",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "secondary-fixed": "#ffdf9f",
+                        "on-tertiary-container": "#f2ffef",
+                        "tertiary-fixed": "#6bff8f",
+                        "tertiary-container": "#00863b",
+                        "on-surface": "#131b2e",
+                        "on-secondary-container": "#6f5100",
+                        "on-primary-container": "#fffaf9",
+                        "surface-tint": "#be0037",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#ffb3b6",
+                        "surface-container": "#eaedff",
+                        "on-background": "#131b2e",
+                        "outline": "#906f70",
+                        "surface": "#faf8ff",
+                        "inverse-on-surface": "#eef0ff",
+                        "on-primary-fixed": "#40000c",
+                        "on-tertiary-fixed-variant": "#005321",
+                        "surface-bright": "#faf8ff",
+                        "primary": "#b80035",
+                        "inverse-surface": "#283044",
+                        "tertiary": "#006a2d",
+                        "primary-fixed": "#ffdada",
+                        "surface-dim": "#d2d9f4",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#ffc329",
+                        "on-secondary-fixed": "#261a00",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#e11d48",
+                        "primary-fixed-dim": "#ffb3b6",
+                        "on-tertiary-fixed": "#002109"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "12px",
+                        "container-max": "1200px",
+                        "md": "24px",
+                        "base": "8px",
+                        "gutter": "20px",
+                        "lg": "48px",
+                        "xl": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Archivo Narrow"],
+                        "whatsapp-label": ["Plus Jakarta Sans"],
+                        "headline-md": ["Archivo Narrow"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-bold": ["Archivo Narrow"],
+                        "display-lg": ["Archivo Narrow"],
+                        "headline-lg": ["Archivo Narrow"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                        "whatsapp-label": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-bold": ["14px", {"lineHeight": "20px", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .road-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(19, 27, 46, 1);
+        }
+        .road-shadow-hover:active {
+            transform: translate(2px, 2px);
+            box-shadow: 0px 0px 0px 0px rgba(19, 27, 46, 1);
+        }
+        .whatsapp-pill {
+            background-color: #22C55E;
+            color: white;
+            border-radius: 9999px;
+            box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 0.2);
+            transition: all 0.2s ease;
+        }
+        .whatsapp-pill:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="w-full h-20 bg-surface border-b-2 border-on-surface">
+<div class="flex justify-between items-center px-gutter max-w-container-max mx-auto h-full">
+<div class="font-headline-md text-headline-md font-bold text-primary uppercase tracking-tighter">
+                Auto Escola Guadalupe
+            </div>
+<div class="hidden md:flex items-center gap-md">
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors duration-200" href="#servicos">SERVIÇOS</a>
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors duration-200" href="#diferenciais">DIFERENCIAIS</a>
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors duration-200" href="#depoimentos">DEPOIMENTOS</a>
+<a class="font-label-bold text-label-bold text-on-surface hover:text-primary transition-colors duration-200" href="#localizacao">LOCALIZAÇÃO</a>
+</div>
+<a class="bg-primary text-on-primary px-md py-sm font-label-bold text-label-bold road-shadow road-shadow-hover uppercase" href="https://wa.me/5521971437230">
+                CONTATO
+            </a>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Instrutor Profissional" class="w-full h-full object-cover" data-alt="A smiling professional driving instructor in a modern, white instruction car, parked on a bright sunny street in Rio de Janeiro. The lighting is high-contrast and clear, creating a reliable and instructional atmosphere. The color palette features vibrant red accents against the urban landscape, reflecting the brand identity of clarity and safety in driver education." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlOHniGFzZrKpGEFHGSSjQsQss1TJI4X1RBw3Beg_mdoooUyWxitDaa_iDl18iiWLTvDfsnGPy4Idi7tO2PQsMv5r5RfIAljgWX87lMmt344_ZNdhj5DV72M2LeRbY2hdcItJ-j1zftXaVeaTbrNBtc-KX7SNgAlIeC_S3mYdla0MXD7qlOORbE-ow8BzPLfsOTbAygeSZO5rmqYmJMTVaMoPQSvZlG1eg29MrNBQHAlzalbINLE5-45MHJYbdYp-7VG-at6kcd841">
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 px-gutter max-w-container-max mx-auto w-full py-xl">
+<div class="max-w-2xl bg-surface/90 p-lg border-2 border-on-surface road-shadow">
+<h1 class="font-display-lg text-display-lg text-primary uppercase mb-md">
+                    Auto Escola Guadalupe
+                </h1>
+<p class="font-body-lg text-body-lg mb-lg text-on-surface-variant font-medium">
+                    Conquiste sua CNH na Zona Norte com quem entende de aprovação. Tradição, instrutores qualificados e agilidade no Rio de Janeiro.
+                </p>
+<a class="inline-flex items-center gap-xs whatsapp-pill px-lg py-md font-whatsapp-label text-whatsapp-label uppercase" href="https://wa.me/5521971437230">
+<span class="material-symbols-outlined">chat</span>
+                    Quero minha CNH agora
+                </a>
+</div>
+</div>
+</header>
+<!-- Sobre Section -->
+<section class="py-xl bg-surface transition-all duration-700">
+<div class="px-gutter max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md flex items-center gap-xs">
+<span class="w-12 h-2 bg-primary inline-block"></span>
+                    Sobre Nós
+                </h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-md">
+<p class="">A Auto Escola Guadalupe é referência em formação de condutores na Zona Norte. Com uma avaliação sólida de <strong>4.9 estrelas</strong>, construímos nossa história baseada na transparência e no sucesso de nossos alunos.</p>
+<p class="">Contamos com instrutores credenciados pelo DETRAN-RJ, horários flexíveis para quem trabalha ou estuda, e um atendimento focado na agilidade burocrática.</p>
+</div>
+<div class="mt-lg grid grid-cols-2 gap-md">
+<div class="p-md border-2 border-on-surface bg-secondary-container">
+<span class="font-display-lg text-headline-lg text-on-secondary-container block">4.9/5</span>
+<span class="font-label-bold text-label-bold uppercase">Nota no Google</span>
+</div>
+<div class="p-md border-2 border-on-surface bg-primary text-on-primary">
+<span class="font-display-lg text-headline-lg block">100%</span>
+<span class="font-label-bold text-label-bold uppercase">Instrutores Certificados</span>
+</div>
+</div>
+</div>
+<div class="relative h-[400px]">
+<img alt="Instrução Prática" class="w-full h-full object-cover border-2 border-on-surface road-shadow" data-alt="Close up of a driver's hands on a steering wheel of a modern car, shot with professional sharp lighting emphasizing high-contrast details. The background shows a clean urban road setting during daylight, conveying control and expert instruction. The aesthetic is modern and authoritative, using a clear neutral palette with sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWBuRxllbkXXw0X1GNZ1WRnxQOLrrKcG9dXfY8Ne-jhBwB3jIBnw_DYmCwxUdlJU7doXCqdLgvlJBYkEJUh2Tk232tlHwt2jfHM7Ki_Ydu19ciXZtU4ShbUR6j2voIid8T2hFV-AlC12zQw-fY-0A-XcTmaT0nW2N2IzYieWsUBivmWM685b9FjibG-fY6FjFymZAufBSuhhubo_-sWBMtlazn3Zwk2jhJuTGKeFlox9db6I6hLV0WHLI658Wn17BU9OMuwAQojdN7">
+</div>
+</div>
+</section>
+<!-- Serviços (Bento Grid Style) -->
+<section class="py-xl bg-surface-container-low transition-all duration-700" id="servicos">
+<div class="px-gutter max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-on-surface text-center mb-xl uppercase">Nossos Serviços</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- 1a Habilitação -->
+<div class="md:col-span-8 bg-surface p-lg border-2 border-on-surface road-shadow flex flex-col justify-between group hover:bg-primary-fixed transition-colors">
+<div>
+<div class="flex justify-between items-start mb-md">
+<span class="material-symbols-outlined text-primary text-4xl">directions_car</span>
+<span class="bg-secondary text-on-secondary px-base py-xs text-label-bold uppercase">Mais Procurado</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg mb-sm">Primeira Habilitação (A/B)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg">Processo completo para carro e moto. Acompanhamento desde os exames iniciais até a prova final com instrutores pacientes.</p>
+</div>
+<a class="mt-lg inline-flex items-center gap-xs font-label-bold text-label-bold text-primary hover:underline" href="https://wa.me/5521971437230">
+                        SAIBA MAIS VIA WHATSAPP <span class="material-symbols-outlined">trending_flat</span>
+</a>
+</div>
+<!-- Adição de Categoria -->
+<div class="md:col-span-4 bg-secondary-container p-lg border-2 border-on-surface road-shadow">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl mb-md">add_circle</span>
+<h3 class="font-headline-md text-headline-md mb-sm">Adição de Categoria</h3>
+<p class="font-body-md text-body-md text-on-secondary-container mb-lg">Já tem CNH? Adicione Moto ou Carro de forma rápida e simplificada.</p>
+<a class="bg-on-secondary-container text-surface px-md py-sm font-label-bold text-label-bold block text-center road-shadow-hover" href="https://wa.me/5521971437230">SOLICITAR</a>
+</div>
+<!-- Reciclagem -->
+<div class="md:col-span-4 bg-surface-container-highest p-lg border-2 border-on-surface road-shadow">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">history</span>
+<h3 class="font-headline-md text-headline-md mb-sm">Curso de Reciclagem</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Regularize sua situação com nosso curso teórico obrigatório para condutores suspensos.</p>
+<a class="border-2 border-on-surface px-md py-sm font-label-bold text-label-bold block text-center road-shadow-hover" href="https://wa.me/5521971437230">INFORMAÇÕES</a>
+</div>
+<!-- Aulas para Habilitados -->
+<div class="md:col-span-8 bg-surface p-lg border-2 border-on-surface road-shadow flex flex-col md:flex-row gap-lg items-center">
+<div class="flex-1">
+<span class="material-symbols-outlined text-primary text-4xl mb-md">verified_user</span>
+<h3 class="font-headline-lg text-headline-lg mb-sm">Aulas para Habilitados</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Perdeu o medo? Nossos especialistas ajudam você a recuperar a confiança no trânsito urbano do Rio.</p>
+<a class="mt-md inline-block whatsapp-pill px-md py-sm font-whatsapp-label text-whatsapp-label uppercase" href="https://wa.me/5521971437230">Falar com Consultor</a>
+</div>
+<img alt="Treinamento para Habilitados" class="w-full md:w-48 h-48 object-cover border-2 border-on-surface" data-alt="A focused young woman driving a car during a training session with an instructor partially visible in the passenger seat. The interior of the car is clean and modern, with natural daylight filtering through the windows. The mood is calm and educational, following the high-contrast professional style with a focus on safety and learning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByW8r89YMVN11oNdeHRnQ3c18AFB5A5upb-NnjzWyDSOxpOvfftTRE0Kd_nuWSYJNzYKo7aV5ApacISNCafbfAn6uqNywC8elY8u7Z47GCYSOM5qswY0WgnT8Ac6f80O6jQdxS860BsOJoC2JqG3BatamFHI8-CCDFXSmDFqj7e6W_niPHy1mj8mEgYerpQN0Xc1PRfutxcAcACeK6LDSY0m8XEn_GcWRPKNSwy9oJ9P4MwxdCPCKd3yYwvHpk_IVJkD7XcxmFILvu">
+</div>
+</div>
+</div>
+</section>
+<!-- Diferenciais -->
+<section class="py-xl bg-inverse-surface text-inverse-on-surface transition-all duration-700" id="diferenciais">
+<div class="px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-sm">Por que escolher a Guadalupe?</h2>
+<div class="h-1 w-24 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="text-center p-md">
+<div class="w-20 h-20 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto mb-md road-shadow">
+<span class="material-symbols-outlined text-4xl">minor_crash</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-sm">Frota Moderna</h3>
+<p class="font-body-md text-body-md opacity-80">Carros novos, com direção hidráulica e ar-condicionado para o seu total conforto e facilidade no aprendizado.</p>
+</div>
+<div class="text-center p-md">
+<div class="w-20 h-20 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mx-auto mb-md road-shadow">
+<span class="material-symbols-outlined text-4xl">assignment_turned_in</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-sm">Aprovação Expressiva</h3>
+<p class="font-body-md text-body-md opacity-80">Índices de aprovação acima da média regional, graças à nossa metodologia focada no exame do DETRAN.</p>
+</div>
+<div class="text-center p-md">
+<div class="w-20 h-20 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto mb-md road-shadow">
+<span class="material-symbols-outlined text-4xl">schedule</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-sm">Atendimento Estendido</h3>
+<p class="font-body-md text-body-md opacity-80">Estamos abertos até as 21:00 em dias selecionados, permitindo que você resolva tudo após o seu expediente.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Depoimentos -->
+<section class="py-xl bg-surface transition-all duration-700" id="depoimentos">
+<div class="px-gutter max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-xl uppercase text-center">O que dizem nossos alunos</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Depoimento 1 -->
+<div class="bg-surface p-md border-2 border-on-surface road-shadow">
+<div class="flex text-secondary mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md italic mb-lg text-on-surface-variant">"Instrutores com muita paciência. Tinha muito medo de dirigir e hoje já estou com a minha provisória na mão. Recomendo muito!"</p>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-surface-variant rounded-full flex items-center justify-center font-bold text-primary">RM</div>
+<span class="font-label-bold text-label-bold">Ricardo M.</span>
+</div>
+</div>
+<!-- Depoimento 2 -->
+<div class="bg-surface p-md border-2 border-on-surface road-shadow border-primary">
+<div class="flex text-secondary mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md italic mb-lg text-on-surface-variant">"Atendimento excelente na recepção. Agilidade em marcar as aulas e tirar todas as dúvidas do processo. Melhor da região."</p>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-surface-variant rounded-full flex items-center justify-center font-bold text-primary">JS</div>
+<span class="font-label-bold text-label-bold">Juliana S.</span>
+</div>
+</div>
+<!-- Depoimento 3 -->
+<div class="bg-surface p-md border-2 border-on-surface road-shadow">
+<div class="flex text-secondary mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md italic mb-lg text-on-surface-variant">"Fiz minha adição de categoria A aqui e foi tudo muito rápido. Carros e motos sempre bem cuidados. Nota 10!"</p>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-surface-variant rounded-full flex items-center justify-center font-bold text-primary">FC</div>
+<span class="font-label-bold text-label-bold">Fabio C.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Localização e Contato -->
+<section class="py-xl bg-surface-container-low border-t-2 border-on-surface transition-all duration-700" id="localizacao">
+<div class="px-gutter max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-xl">
+<div class="space-y-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md uppercase">Onde Estamos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md flex items-start gap-xs">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                        Estrada do Camboatá, 2231 - Loja C<br>Guadalupe, Rio de Janeiro - RJ
+                    </p>
+<a class="font-label-bold text-label-bold text-primary hover:underline flex items-center gap-xs" href="https://maps.google.com/?q=Estrada+do+Camboatá+2231+Loja+C+Guadalupe+Rio+de+Janeiro" target="_blank">
+                        ABRIR NO GOOGLE MAPS <span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+<div class="bg-secondary-container p-lg border-2 border-on-surface road-shadow">
+<h3 class="font-headline-md text-headline-md mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined">schedule</span>
+                        Horário de Funcionamento
+                    </h3>
+<ul class="space-y-xs font-body-md text-body-md text-on-secondary-container">
+<li class="flex justify-between border-b border-on-secondary-container/20 py-xs">
+<span class="font-bold">Seg/Qua/Qui:</span> <span class="">07:00 - 21:00</span>
+</li>
+<li class="flex justify-between border-b border-on-secondary-container/20 py-xs">
+<span class="font-bold">Ter/Sex:</span> <span class="">07:00 - 20:00</span>
+</li>
+<li class="flex justify-between py-xs">
+<span class="font-bold">Sábados:</span> <span class="">07:00 - 14:00</span>
+</li>
+</ul>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-bold text-label-bold uppercase text-on-surface-variant">Telefone e WhatsApp</span>
+<a class="text-headline-md font-headline-md text-primary hover:text-primary-container transition-colors" href="https://wa.me/5521971437230">
+                        +55 21 97143-7230
+                    </a>
+</div>
+</div>
+<div class="min-h-[400px] border-2 border-on-surface road-shadow relative"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJKs3a2lIrVsVig286IwAKFUNbTo_VH6KwMH_VJ1yO8ZbEwmGgLmnbRTb6yglbHdaz9qX6YE_naIPVJ8DsB-UVPNFquNlgtsH4Lhuc3sLWZi5A5p0a9jSDnWJDPbXm5Xq4Kcbt9fcU4-OznTjsI40fh3U70jlvU-hNNlCRxizFMowSRp6ryjEjvIhPRiWUGRxATFhDAdEbcZeyopoCuaVRomzVN91PQyKxJBUJfVS1QxSp_6vfctYbuZxo4rAFymJYo_nMtyyMEXFs" alt="Mapa Estrada do Camboatá, 2231, Guadalupe, Rio de Janeiro" class="w-full h-full object-cover"></div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t-2 border-on-surface py-lg">
+<div class="px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-sm">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-headline-md text-headline-md font-bold text-primary uppercase">
+                    Auto Escola Guadalupe
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">
+                    Auto Escola Guadalupe. Todos os direitos reservados.
+                </p>
+</div>
+<div class="flex gap-md">
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline" href="#">Privacidade</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline" href="#">Termos de Uso</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline" href="#">Dúvidas</a>
+</div>
+<div class="flex gap-md mt-md md:mt-0">
+<a class="w-10 h-10 border-2 border-on-surface flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors" href="#">
+<svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.269-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="w-10 h-10 border-2 border-on-surface flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors" href="#">
+<svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple animation for numbers when in viewport
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700');
+        });
+    </script>
+
+
+</body></html>
